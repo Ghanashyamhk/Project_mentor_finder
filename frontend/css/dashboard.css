@@ -1,0 +1,387 @@
+/* ================= GLOBAL RESET ================= */
+
+*{
+  transition: 
+    background-color 0.3s ease, 
+    color 0.3s ease,
+    box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+body{
+  margin:0;
+  font-family:'Times New Roman', serif;
+  background:#f8fafc;
+  color:#020617;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ================= DARK MODE ================= */
+
+body.dark{
+  background:#020617;
+  color:white;
+}
+
+/* ================= TOP BAR ================= */
+
+.topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:8px 16px;
+  background:#0b1d45;
+  color:white;
+}
+
+body.dark .topbar{
+  background:#020617;
+}
+
+/* ================= CONTENT ================= */
+
+.content{
+  padding:20px;
+  background:white;
+}
+
+body.dark .content{
+  background:#020617;
+}
+
+/* ================= WELCOME ================= */
+
+#welcome{
+  color:#60a5fa;
+  font-size:24px;
+}
+
+body.dark #welcome{
+  color:#93c5fd;
+}
+
+/* ================= TAB BAR ================= */
+
+.tab-bar{
+  display:flex;
+  background:#4f7ee8;
+  padding:8px;
+  border-radius:12px 12px 0 0;
+}
+
+body.dark .tab-bar{
+  background:#1e293b;
+}
+
+.tab{
+  background:#6b8ff2;
+  color:white;
+  padding:8px 10px;
+  border-radius:10px 10px 0 0;
+  margin-right:4px;
+  cursor:pointer;
+  position:relative;
+  font-size: 14px;
+}
+
+.tab:hover{
+  background:#3758c9;
+  box-shadow:#0852ad 0px 0px 9px;
+}
+
+.tab.active{
+  background:#1e3a8a;
+}
+
+body.dark .tab{
+  background:#334155;
+}
+
+body.dark .tab.active{
+  background:#0f172a;
+}
+
+/* ================= TAB WRAPPER ================= */
+
+.tab-wrapper{
+  border:1px solid #93c5fd;
+  border-top:none;
+  padding:20px;
+  border-radius:0 0 12px 12px;
+  background:#f8fbff;
+}
+
+body.dark .tab-wrapper{
+  background:#020617;
+  border-color:#334155;
+}
+
+/* ================= GRID ================= */
+
+.domains{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+}
+
+/* ================= CARD ================= */
+
+.card{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px;
+  border-radius:10px;
+  background:white;
+}
+
+body.dark .card{
+  background:#1e293b;
+}
+
+.card h4{
+  color:#0b1d45;
+}
+
+body.dark .card h4{
+  color:#e5e7eb;
+}
+
+.card p{
+  color:#475569;
+}
+
+body.dark .card p{
+  color:#cbd5f5;
+}
+
+.card:hover{
+  transform:translateY(-6px) scale(1.01);
+  box-shadow:
+    0 0 12px #93c5fd,
+    0 0 22px #60a5fa;
+}
+
+body.dark .card:hover{
+  box-shadow:
+    0 0 10px #134fa4,
+    0 0 18px #0b58c3;
+}
+
+/* ================= BUTTONS ================= */
+
+.btn{
+  padding:8px 14px;
+  background:#1e3a8a;
+  color:white;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+.btn:hover{
+  transform:scale(1.03);
+  box-shadow:
+    0 0 6px #3b82f6,
+    0 0 14px #60a5fa;
+}
+
+body.dark .btn{
+  background:#475569;
+}
+
+/* ACCEPT */
+
+.btn.accept{
+  background:#16a34a;
+}
+
+.btn.accept:hover{
+  background:#15803d;
+}
+
+/* REJECT */
+
+.btn.reject{
+  background:#dc2626;
+}
+
+.btn.reject:hover{
+  background:#b91c1c;
+}
+
+/* DELETE */
+
+.btn.delete-btn{
+  background:#dc2626;
+  margin-top: 10px;
+}
+
+.btn.delete-btn:hover{
+  background:#b91c1c;
+  box-shadow:
+    0 0 6px #dc2626,
+    0 0 12px #b91c1c;
+}
+
+/* ================= LOGOUT & THEME ================= */
+
+#logoutBtn,
+#themeToggle{
+  background:#4f7ee8;
+  color:white;
+  border:none;
+  padding:6px 12px;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+#themeToggle{
+  margin-right:10px;
+}
+
+#logoutBtn:hover,
+#themeToggle:hover{
+  background:#1e3a8a;
+  box-shadow:
+    0 0 6px #60a5fa,
+    0 0 12px #93c5fd;
+}
+
+/* ================= FORM ================= */
+
+.form-box{
+  max-width:500px;
+  margin:auto;
+}
+
+.project-form{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+}
+
+.project-form input,
+.project-form select,
+.project-form textarea{
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #cbd5f5;
+  font-size:14px;
+}
+
+.project-form textarea{
+  height:80px;
+  resize:none;
+}
+
+body.dark .project-form input,
+body.dark .project-form select,
+body.dark .project-form textarea{
+  background:#020617;
+  color:white;
+  border-color:#334155;
+}
+
+/* ================= BACK BUTTON ================= */
+
+.back-btn{
+  padding:6px 10px;
+  font-size:14px;
+  background:#1e3a8a;
+  color:white;
+  border-radius:6px;
+  cursor:pointer;
+  display:inline-block;
+}
+
+.back-btn:hover{
+  transform:scale(1.03);
+  box-shadow:#84aceb 0px 0px 9px;
+}
+
+body.dark .back-btn{
+  background:#475569;
+}
+
+/* ================= SAFE PAGE TRANSITION ================= */
+
+body.slide-out{
+  transform:translateX(-100%);
+}
+
+
+/* ================= TAB UNDERLINE ANIMATION ================= */
+
+.tab::after{
+  content:"";
+  position:absolute;
+  bottom:-2px;
+  left:0;
+  width:0%;
+  height:3px;
+  background:#ffffff;
+  transition:width 0.3s ease;
+}
+
+.tab.active::after{
+  width:100%;
+}
+
+/* Dark mode underline */
+body.dark .tab::after{
+  background:#93c5fd;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #0b1d45;
+  color: white;
+  margin-top: auto;
+}
+
+body.dark footer {
+  background: #020617;
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 15px;
+  }
+
+  .domains {
+    gap: 15px;
+  }
+}
+
+
+.team-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+.team-card h3 {
+  margin-bottom: 10px;
+}
+
+.team-card a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.team-card a:hover {
+  text-decoration: underline;
+}

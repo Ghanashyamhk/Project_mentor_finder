@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Login | Mentor Platform</title>
+
+  <link rel="stylesheet" href="css/auth.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <div class="signup-container">
+
+    <h2>Login</h2>
+
+    <form id="loginForm">
+
+      <label>Email</label>
+      <input type="email" id="loginEmail" required>
+
+      <label>Password</label>
+      <div class="password-box">
+        <input type="password" id="loginPassword" required>
+        <i class="fa-solid fa-eye" id="toggleLoginPassword"></i>
+      </div>
+
+      <button type="submit">Login</button>
+
+      <button type="button" id="googleLogin" class="google-btn">
+        <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg">
+        Continue with Google
+      </button>
+
+      <p class="link">
+        Don’t have an account?
+        <a href="signup.html">Create one</a>
+      </p>
+
+    </form>
+
+  </div>
+
+  <footer>
+    <p>© 2026 MentorHub</p>
+  </footer>
+
+  <!-- Password Toggle JS -->
+  <script>
+    const toggleIcon = document.getElementById("toggleLoginPassword");
+    const passwordInput = document.getElementById("loginPassword");
+
+    toggleIcon.addEventListener("click", () => {
+      const isHidden = passwordInput.type === "password";
+
+      passwordInput.type = isHidden ? "text" : "password";
+      toggleIcon.classList.toggle("fa-eye");
+      toggleIcon.classList.toggle("fa-eye-slash");
+    });
+  </script>
+  <script src="js/auth.js"></script>
+
+
+</body>
+</html>

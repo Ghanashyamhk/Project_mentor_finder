@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mentor Dashboard</title>
+  <link rel="stylesheet" href="../css/dashboard.css">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+  <h2>Mentor Dashboard</h2>
+
+  <div>
+    <button id="themeToggle">🌙</button>
+    <button id="logoutBtn">Logout</button>
+  </div>
+</header>
+
+<section class="content">
+
+<h3 id="welcome"></h3>
+
+<!-- TAB BAR -->
+<div class="tab-bar">
+
+  <div class="tab active"
+   onclick="showTab('domainsTab', this)">
+   Domains
+  </div>
+
+  <div class="tab"
+   onclick="showTab('myProjectsTab', this)">
+   My Projects
+  </div>
+
+  <div class="tab"
+   onclick="showTab('requestsTab', this)">
+   Requests
+  </div>
+
+  <div class="tab"
+   onclick="showTab('notifyTab', this)">
+   Notifications
+  </div>
+
+</div>
+
+<!-- DOMAINS TAB -->
+<div id="domainsTab" class="tabContent">
+
+ <div class="tab-wrapper">
+
+  <h4>Select Domain to Add Project</h4>
+
+  <div class="domains">
+
+   <div class="card">
+    <h4>Frontend</h4>
+    <p>HTML, CSS, JS, React</p>
+    <button class="btn"
+     onclick="goToAddProject('frontend')">
+     Add Idea
+    </button>
+   </div>
+
+   <div class="card">
+    <h4>Backend</h4>
+    <p>Node, PHP, APIs</p>
+    <button class="btn"
+     onclick="goToAddProject('backend')">
+     Add Idea
+    </button>
+   </div>
+
+   <div class="card">
+    <h4>Full Stack</h4>
+    <p>Frontend + Backend</p>
+    <button class="btn"
+     onclick="goToAddProject('fullstack')">
+     Add Idea
+    </button>
+   </div>
+
+   <div class="card">
+    <h4>AI / ML</h4>
+    <p>Machine Learning</p>
+    <button class="btn"
+     onclick="goToAddProject('aiml')">
+     Add Idea
+    </button>
+   </div>
+
+   <div class="card">
+    <h4>Data Science</h4>
+    <p>Data analysis</p>
+    <button class="btn"
+     onclick="goToAddProject('datascience')">
+     Add Idea
+    </button>
+   </div>
+
+   <div class="card">
+    <h4>IoT</h4>
+    <p>Hardware projects</p>
+    <button class="btn"
+     onclick="goToAddProject('iot')">
+     Add Idea
+    </button>
+   </div>
+
+   <div class="card">
+    <h4>DevOps</h4>
+    <p>CI/CD, Docker</p>
+    <button class="btn"
+     onclick="goToAddProject('devops')">
+     Add Idea
+    </button>
+   </div>
+
+  </div>
+ </div>
+</div>
+
+<!-- MY PROJECTS TAB -->
+<div id="myProjectsTab"
+ class="tabContent"
+ style="display:none;">
+
+ <div class="tab-wrapper">
+  <h4>My Projects</h4>
+  <div id="myProjects"
+   class="domains"></div>
+  <!-- TEAM INFO CARD -->
+  <div id="teamCard" class="team-card" style="display:none;">
+    <h3>Project Team</h3>
+    <div id="teamContent"></div>
+    <button class="btn" onclick="closeTeam()">Close</button>
+  </div>
+ </div>
+
+</div>
+
+<!-- REQUESTS -->
+<div id="requestsTab"
+ class="tabContent"
+ style="display:none;">
+
+ <div class="tab-wrapper">
+  <h4>Student Requests</h4>
+  <div id="requestContainer"
+   class="domains"></div>
+ </div>
+</div>
+
+<!-- NOTIFICATIONS -->
+<div id="notifyTab"
+ class="tabContent"
+ style="display:none;">
+
+ <div class="tab-wrapper">
+  <h4>Notifications</h4>
+  <div id="mentorNotifyBox"
+   class="domains"></div>
+ </div>
+</div>
+
+</section>
+
+
+<script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+<script src="../js/mentor.js"></script>
+<script src="../js/theme.js"></script>
+
+<footer>
+  <p>© 2026 MentorHub</p>
+</footer>
+
+</body>
+</html>
